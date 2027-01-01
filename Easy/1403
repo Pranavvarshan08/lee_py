@@ -1,0 +1,13 @@
+class Solution:
+    def minSubsequence(self, nums: list[int]) -> list[int]:
+        nums.sort(reverse=True)
+        total=sum(nums)
+        current=0
+        selected=[]
+        for num in nums:
+            current  +=num
+            selected.append(num)
+
+            if current>total-current:
+                break
+        return selected
