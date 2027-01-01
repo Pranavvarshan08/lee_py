@@ -1,0 +1,9 @@
+class Solution:
+    def maximizeSum(self, nums: List[int], k: int) -> int:
+        maximum=max(nums)
+        total=0
+
+        for i in range(k):
+            total += maximum
+            maximum += 1
+        return total
